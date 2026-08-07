@@ -1,64 +1,121 @@
-# Dossier `.github`
+# GitHub Project Template
 
-Ce dossier contient les fichiers utilisés par GitHub pour organiser la contribution,
-le support, la sécurité, les discussions techniques et les propositions de modification
-autour du projet.
+> A reusable foundation for creating structured, documented and publishable GitHub projects.
 
-Il ne contient pas la documentation principale du projet.
+## English
 
-La documentation de référence se trouve dans les fichiers et dossiers principaux du dépôt,
-notamment :
+**GitHub Project Template** is a reusable project foundation designed to help start, structure, document and publish a project on GitHub without rebuilding the same documentation from scratch every time.
 
-- `README.md`
-- `ORGANISATION_DU_PROJET.md`
-- `STRUCTURE_GENERALE.md`
-- `docs/`
+It provides a ready-to-use framework for:
 
-## Contenu du dossier
+- project vision and principles;
+- documentation and project organization;
+- modules and architecture;
+- roadmap and decisions;
+- contribution guidelines;
+- security and support;
+- project structure and inventories;
+- human and AI-assisted workflows.
 
-- `CODE_OF_CONDUCT.md` — règles de comportement attendues dans les échanges autour du projet.
-- `CONTRIBUTING.md` — règles pour proposer une contribution proprement.
-- `SECURITY.md` — consignes pour signaler un problème sensible ou une faille.
-- `SUPPORT.md` — indications pour demander de l’aide ou poser une question.
-- `pull_request_template.md` — modèle utilisé lors d’une proposition de modification.
-- `ISSUE_TEMPLATE/` — modèles utilisés lors de la création d’une issue GitHub.
+The template is designed to remain readable and usable by **humans, AI assistants and development tools**.
 
-## Dossier `ISSUE_TEMPLATE/`
+It does not define the content of your project: it provides the **foundation on which your project can be built**.
 
-Le dossier `ISSUE_TEMPLATE/` contient les modèles proposés automatiquement par GitHub
-lorsqu’une personne ouvre une nouvelle issue.
+### Start here
 
-Il permet de guider les demandes pour éviter les messages trop vagues ou incomplets.
+- [Main README](../README.md)
+- [START_HERE](../START_HERE.md)
+- [Project organization](../ORGANISATION_DU_PROJET.md)
+- [Project structure](../STRUCTURE_GENERALE.md)
+- [Documentation](../docs/)
+- [User guide](../guide_utilisateur/)
 
-Contenu prévu :
+### Using this template
 
-- `bug_report.md` — pour signaler un problème, une erreur, une incohérence ou un comportement inattendu.
-- `feature_request.md` — pour proposer une amélioration, une nouvelle idée ou une évolution du projet.
-- `question.md` — pour poser une question sans forcément signaler un bug ni proposer une modification.
+Create a new project from this repository, then adapt the documents to your own project.
 
-## Rôle des modèles d’issues
+The supplied structure is intended to evolve with the project rather than impose a fixed architecture.
 
-Les modèles d’issues servent à structurer les échanges.
+Generated project structures can be updated using the Python tools supplied with the repository.
 
-Ils doivent aider à préciser :
+---
 
-- ce qui est observé ;
-- ce qui était attendu ;
-- le fichier, dossier ou document concerné ;
-- le contexte de la demande ;
-- les éventuelles pistes de correction.
+## Français
 
-Ils ne doivent pas remplacer la documentation du projet.
+**GitHub Project Template** est une fondation de projet réutilisable conçue pour aider à démarrer, structurer, documenter et publier un projet sur GitHub sans reconstruire à chaque fois la même base documentaire.
 
-## Principe
+Le modèle fournit une structure prête à l’emploi pour :
 
-Le dossier `.github` sert uniquement à améliorer la gestion du projet sur GitHub.
+- la vision et les principes du projet ;
+- la documentation et l’organisation ;
+- les modules et l’architecture ;
+- la feuille de route et les décisions ;
+- les règles de contribution ;
+- la sécurité et le support ;
+- la structure et les inventaires du projet ;
+- les méthodes de travail humaines et assistées par IA.
 
-Il ne doit pas devenir :
+Le modèle est conçu pour rester lisible et utilisable par **les humains, les assistants IA et les outils de développement**.
 
-- un espace de documentation générale ;
-- un dossier de suivi projet complet ;
-- une archive ;
-- un doublon des fichiers présents à la racine ou dans `docs/`.
+Il ne définit pas le contenu de votre projet : il fournit **la fondation sur laquelle construire votre projet**.
 
-Une responsabilité = un dossier.
+### Par où commencer
+
+- [README principal](../README.md)
+- [START_HERE](../START_HERE.md)
+- [Organisation du projet](../ORGANISATION_DU_PROJET.md)
+- [Structure du projet](../STRUCTURE_GENERALE.md)
+- [Documentation](../docs/)
+- [Guide utilisateur](../guide_utilisateur/)
+
+### Utiliser ce modèle
+
+Créez un nouveau projet à partir de ce dépôt, puis adaptez les documents à votre propre projet.
+
+La structure fournie est destinée à évoluer avec le projet plutôt qu’à imposer une architecture figée.
+
+Les structures générées du projet peuvent être mises à jour grâce aux outils Python fournis avec le dépôt.
+
+---
+
+## About the `.github` folder
+
+The `.github` folder contains the files used by GitHub to organize collaboration around the project.
+
+It includes contribution rules, support information, security policies, issue templates and pull request templates.
+
+The main project documentation remains available in the root files and in the `docs/` directory.
+
+### Main files
+
+- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) — expected behaviour when participating in the project.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — contribution guidelines.
+- [`SECURITY.md`](SECURITY.md) — security policy and vulnerability reporting.
+- [`SUPPORT.md`](SUPPORT.md) — support information.
+- [`pull_request_template.md`](pull_request_template.md) — pull request template.
+- [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE/) — GitHub issue templates.
+
+---
+
+## À propos du dossier `.github`
+
+Le dossier `.github` contient les fichiers utilisés par GitHub pour organiser la collaboration autour du projet.
+
+Il regroupe notamment les règles de contribution, les informations de support, la politique de sécurité ainsi que les modèles d’issues et de pull requests.
+
+La documentation principale du projet reste disponible dans les fichiers de la racine et dans le dossier `docs/`.
+
+### Fichiers principaux
+
+- [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) — règles de comportement attendues autour du projet.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — règles et méthode de contribution.
+- [`SECURITY.md`](SECURITY.md) — politique de sécurité et signalement des vulnérabilités.
+- [`SUPPORT.md`](SUPPORT.md) — informations concernant le support.
+- [`pull_request_template.md`](pull_request_template.md) — modèle de pull request.
+- [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE/) — modèles d’issues GitHub.
+
+---
+
+> **The knowledge grows when it is shared.**  
+> **Le savoir grandit lorsqu’il est partagé.**  
+> — Aldabar
