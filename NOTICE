@@ -1,0 +1,63 @@
+Fondation (dépot github : github-project-template )
+Aldabar Copyright 2026 
+
+Fondation est un template documentaire et technique, publié sous licence
+Apache License, Version 2.0 (voir le fichier `LICENSE` à la racine de ce
+dépôt).
+
+---
+
+## Portée de ce fichier
+
+Ce fichier NOTICE couvre le contenu du dépôt Fondation lui-même : sa
+structure de dossiers, ses fichiers de repère (README, ORGANISATION,
+INVENTAIRE), sa documentation fondatrice (`docs/foundation_docs/`), ses
+modèles de documents légaux (`docs/LEGAL_ET_CONFORMITE/`), et l'ensemble des
+autres fichiers versionnés dans ce dépôt.
+
+## Ce que cela signifie pour un projet créé à partir de Fondation
+
+Un projet créé à partir de Fondation **peut avoir sa propre licence**,
+différente de celle de Fondation. Rien n'oblige un projet dérivé à rester
+sous Apache-2.0.
+
+En revanche, conformément à la licence Apache-2.0 (article 4 — voir
+`LICENSE`) :
+
+- les éléments **repris tels quels ou modifiés depuis Fondation** restent
+  soumis aux conditions de la licence Apache-2.0, notamment la conservation
+  des mentions de copyright, de licence et d'attribution ;
+- ce fichier NOTICE (ou son contenu pertinent) doit être conservé et
+  transmis dans toute redistribution qui inclut des éléments repris depuis
+  Fondation ;
+- un projet dérivé peut ajouter ses propres mentions d'attribution, en plus
+  de celles de Fondation, sans que cela modifie les conditions de la licence
+  Apache-2.0 elle-même.
+
+**Ce que cela ne signifie pas** : ce n'est pas parce qu'un projet dérivé
+choisit une autre licence pour son propre code ou contenu original qu'il peut
+supprimer toute mention de Fondation sur les éléments effectivement repris de
+ce dépôt. Les deux choses sont distinctes — voir
+`docs/foundation_docs/GUIDE_LICENCES.md` pour le détail.
+
+## Nuance sur la documentation et le Core Gesyra
+
+`docs/foundation_docs/13_LICENSE_POLICY.md` (source d'autorité sur la
+politique de licences des dépendances du Core Gesyra documenté dans ce
+dépôt) prévoit une licence **CC BY-SA 4.0** spécifiquement pour la
+documentation officielle du moteur Gesyra historique — un périmètre plus
+étroit que le dépôt Fondation.
+
+Cette nuance est clarifiée par **ADR-0028**
+(`docs/foundation_docs/19_ARCHITECTURE_DECISIONS.md`) : Apache-2.0 reste la
+licence principale de Fondation dans son ensemble ; CC BY-SA 4.0 ne
+s'applique **pas** à Fondation dans son ensemble, mais uniquement au
+périmètre spécifique déjà identifié par `13_LICENSE_POLICY.md`
+(documentation officielle du Core Gesyra). Les anciennes décisions ne sont
+pas effacées, seul leur périmètre est précisé.
+
+## Avertissement
+
+Cette page n'est pas un avis juridique. Le titulaire exact du copyright et
+l'année de première publication doivent être confirmés avant toute
+publication officielle du dépôt Fondation.

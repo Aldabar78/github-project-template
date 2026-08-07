@@ -1,0 +1,458 @@
+schema:
+  name: foundation_project
+  version: 0.1.0
+  language: fr
+  last_updated: '2026-08-07'
+project:
+  name: ''
+  display_name: ''
+  short_name: ''
+  slug: ''
+  description_short: ''
+  description_long: ''
+  tagline: ''
+  project_type: ''
+  category: ''
+  domain: ''
+  version: 0.1.0
+  status: ''
+  maturity: ''
+  visibility: public
+  created_date: ''
+  public_launch_date: ''
+  last_release_date: ''
+  language_primary: fr
+  languages:
+  - fr
+  target_platforms: []
+  target_audiences: []
+  keywords: []
+ownership:
+  owner_name: ''
+  owner_public_name: ''
+  owner_type: individual
+  organization_name: ''
+  organization_legal_name: ''
+  copyright_holder: ''
+  copyright_year_start: 2026
+  copyright_year_end: ''
+  intellectual_property_notes: ''
+people:
+  project_owner:
+    name: ''
+    public_name: ''
+    github_username: ''
+    role: Propriétaire du projet
+    contact_email: ''
+  product_owner:
+    name: ''
+    public_name: ''
+    github_username: ''
+    role: Responsable produit
+    contact_email: ''
+  maintainer:
+    name: ''
+    public_name: ''
+    github_username: ''
+    role: Mainteneur principal
+    contact_email: ''
+  developer:
+    name: ''
+    public_name: ''
+    github_username: ''
+    role: Développeur principal
+    contact_email: ''
+  documentation_lead:
+    name: ''
+    public_name: ''
+    github_username: ''
+    role: Responsable documentaire
+    contact_email: ''
+  security_contact:
+    name: ''
+    public_name: ''
+    role: Contact sécurité
+    contact_email: ''
+  legal_contact:
+    name: ''
+    public_name: ''
+    role: Contact juridique
+    contact_email: ''
+  contributors: []
+governance:
+  decision_model: validation humaine
+  final_decision_authority: project_owner
+  contribution_model: ouvert
+  code_review_required: true
+  documentation_review_required: true
+  human_validation_required: true
+  steering_committee: []
+  maintainers: []
+  decision_documents:
+    adr_directory: docs/decisions
+    decision_register: docs/DECISIONS_0.md
+github:
+  username: ''
+  organization: ''
+  repository_name: ''
+  repository_full_name: ''
+  repository_url: ''
+  clone_https_url: ''
+  clone_ssh_url: ''
+  issues_url: ''
+  discussions_url: ''
+  projects_url: ''
+  wiki_url: ''
+  releases_url: ''
+  visibility: public
+  default_branch: main
+  issues_enabled: true
+  discussions_enabled: false
+  wiki_enabled: false
+  projects_enabled: false
+  protected_branches:
+  - main
+websites:
+  main:
+    name: Site officiel
+    url: ''
+    status: ''
+  documentation:
+    name: Documentation
+    url: ''
+    status: ''
+  demo:
+    name: Démonstration
+    url: ''
+    status: ''
+  support:
+    name: Assistance
+    url: ''
+    status: ''
+  status_page:
+    name: État du service
+    url: ''
+    status: ''
+domains:
+  primary: ''
+  reserved: []
+  redirects: []
+contacts:
+  general_email: ''
+  support_email: ''
+  security_email: ''
+  legal_email: ''
+  privacy_email: ''
+  press_email: ''
+social:
+  github: ''
+  linkedin: ''
+  mastodon: ''
+  bluesky: ''
+  x: ''
+  youtube: ''
+  discord: ''
+  matrix: ''
+licenses:
+  code:
+    name: ''
+    identifier: Apache-2.0
+    file: LICENSE
+    url: ''
+  documentation:
+    name: ''
+    identifier: CC-BY-SA-4.0
+    file: LICENSE-DOCS
+    url: ''
+  assets:
+    name: ''
+    identifier: ''
+    file: ''
+  third_party:
+    register_file: THIRD_PARTY_NOTICES.md
+legal:
+  jurisdiction_country: ''
+  jurisdiction_region: ''
+  legal_entity_name: ''
+  legal_form: ''
+  company_number: ''
+  vat_number: ''
+  registered_address: ''
+  correspondence_address: ''
+  privacy_policy_url: ''
+  legal_notice_url: ''
+  terms_of_use_url: ''
+  gdpr_applies: false
+  gdpr_controller_name: ''
+  gdpr_contact_email: ''
+  dpo_name: ''
+  dpo_email: ''
+  legal_templates_require_validation: true
+  legal_disclaimer: 'Les modèles juridiques et de conformité sont fournis à titre indicatif. Ils doivent être contrôlés, adaptés et validés avant publication ou utilisation dans un projet réel.
+
+    '
+branding:
+  project_name_display: ''
+  tagline: ''
+  signature_author: ''
+  logo_path: ''
+  logo_dark_path: ''
+  logo_light_path: ''
+  favicon_path: ''
+  primary_color: ''
+  secondary_color: ''
+  background_color: ''
+  text_color: ''
+  font_primary: ''
+  font_secondary: ''
+  brand_guidelines_file: ''
+technical:
+  project_type: ''
+  repository_root: .
+  source_directory: src
+  documentation_directory: docs
+  scripts_directory: scripts
+  tests_directory: tests
+  examples_directory: examples
+  assets_directory: assets
+  generated_directory: generated
+  temporary_directory: .tmp
+  primary_language: ''
+  programming_languages: []
+  markup_languages:
+  - Markdown
+  - YAML
+  minimum_python_version: ''
+  package_manager: ''
+  build_system: ''
+  supported_operating_systems: []
+  supported_architectures: []
+  command_line_interface: false
+  graphical_interface: false
+  web_interface: false
+  api_available: false
+  configuration_files:
+  - foundation_project.yaml
+architecture:
+  architecture_style: ''
+  deployment_type: ''
+  execution_mode: ''
+  modules: []
+  external_services: []
+  external_apis: []
+data:
+  collects_personal_data: false
+  stores_personal_data: false
+  transmits_personal_data: false
+  data_storage_type: ''
+  database_used: false
+  database_engine: ''
+  accepted_input_formats: []
+  generated_output_formats: []
+  data_retention_policy: ''
+  backup_policy: ''
+  deletion_policy: ''
+security:
+  security_policy_file: .github/SECURITY.md
+  vulnerability_reporting_email: ''
+  authentication_required: false
+  authorization_required: false
+  encryption_at_rest: false
+  encryption_in_transit: false
+  follows_symlinks: false
+  maximum_file_size_mb: ''
+  zip_slip_protection: false
+  zip_bomb_protection: false
+  security_review_required: true
+  dependency_scanning_enabled: false
+  secret_scanning_enabled: false
+privacy:
+  privacy_policy_file: ''
+  personal_data_processing: false
+  analytics_enabled: false
+  telemetry_enabled: false
+  cookies_used: false
+  third_party_tracking: false
+  third_party_analytics_provider: ''
+quality:
+  tests_required: true
+  test_directory: tests
+  unit_tests: true
+  integration_tests: true
+  end_to_end_tests: false
+  minimum_coverage_percent: ''
+  linting_enabled: true
+  formatting_enabled: true
+  type_checking_enabled: true
+  reproducible_outputs_required: true
+  deterministic_processing_required: true
+  non_alteration_required: true
+dependencies:
+  runtime: []
+  development: []
+  lock_file: ''
+  dependency_policy_file: ''
+  update_policy: validation humaine
+  automatic_updates: false
+documentation:
+  format: Markdown
+  primary_language: fr
+  translated_languages: []
+  translation_status: {}
+  documentation_root: docs
+  generated_documentation_directory: generated/docs
+  naming_convention: UPPER_SNAKE_CASE
+  document_version_suffix: _0
+  pilot_files_keep_stable_name: true
+  pilot_files:
+  - README.md
+  - 00_INDEX.md
+  - ORDRE_DE_LECTURE.md
+  - STRUCTURE_GENERALE.md
+  - CHANGELOG.md
+  content_files_use_version_suffix: true
+documents:
+  readme: README.md
+  index: 00_INDEX.md
+  order_of_reading: ORDRE_DE_LECTURE.md
+  white_paper: docs/LIVRE_BLANC_0.md
+  constitution: docs/01_CONSTITUTION_0.md
+  philosophy: docs/02_PHILOSOPHIE_0.md
+  glossary: docs/GLOSSAIRE_0.md
+  roadmap: docs/ROADMAP_0.md
+  architecture: docs/ARCHITECTURE_0.md
+  decisions: docs/DECISIONS_0.md
+  organization: ORGANISATION_DU_PROJET.md
+  structure_general: STRUCTURE_GENERALE.md
+  changelog: CHANGELOG.md
+  contributing: .github/CONTRIBUTING.md
+  code_of_conduct: .github/CODE_OF_CONDUCT.md
+  security: .github/SECURITY.md
+  support: .github/SUPPORT.md
+  license_code: LICENSE
+  license_documentation: LICENSE-DOCS
+  notice: NOTICE
+  third_party_notices: THIRD_PARTY_NOTICES.md
+publication:
+  publication_ready: false
+  open_source: true
+  release_channel: development
+  current_release: ''
+  package_registry: ''
+  package_name: ''
+  release_notes_directory: docs/releases
+  release_process_file: ''
+  versioning_policy: Semantic Versioning
+  signed_releases: false
+  checksums_published: false
+funding:
+  funded: false
+  funding_type: ''
+  funders: []
+  sponsors: []
+  donations_enabled: false
+  donation_url: ''
+  github_sponsors_url: ''
+support:
+  support_model: communautaire
+  support_languages:
+  - fr
+  issue_tracker_enabled: true
+  community_forum_enabled: false
+  response_time_commitment: ''
+  supported_versions: []
+  end_of_life_policy: ''
+automation:
+  structures_script: update_structures_inventaires.py
+  documentation_generator_script: generate_docs.py
+  scripts_must_run_from_repository_root: true
+  structure_generation:
+    enabled: true
+    generated_by_python_script: true
+    automatic_sorting_by_ai: false
+    idempotent: true
+    preview_apply_supported: true
+    local_structure_threshold: 5
+    generated_files_excluded_from_calculations: true
+generation:
+  enabled: true
+  human_validation_required: true
+  overwrite_existing_files: false
+  allow_ai_generation: false
+  allow_ai_suggestions: true
+  unknown_value_marker: À compléter
+  generated_status: brouillon
+  document_version_suffix: _0
+  preview_directory: generated/preview
+  prompt_directory: generated/prompts
+  report_directory: generated/reports
+  backup_directory: generated/backups
+  modes:
+    check:
+      modifies_files: false
+    preview:
+      modifies_source_files: false
+    apply:
+      modifies_source_files: true
+      requires_explicit_confirmation: true
+  source_priority:
+  - foundation_project.yaml
+  - documents.white_paper
+  - documents.constitution
+  - documents.philosophy
+  - documents.decisions
+  - documents.architecture
+  - documents.glossary
+  - documents.roadmap
+  - documents.structure_general
+  rules:
+    never_invent_missing_information: true
+    preserve_existing_content: true
+    preserve_manual_sections: true
+    report_conflicts: true
+    report_missing_values: true
+    report_unused_values: true
+    cite_sources_in_generation_report: true
+    create_backup_before_apply: true
+  protected_files:
+  - LICENSE
+  - LICENSE-DOCS
+  - NOTICE
+  - .gitignore
+  - foundation_project.yaml
+  protected_sections:
+    start_marker: <!-- MANUAL_START -->
+    end_marker: <!-- MANUAL_END -->
+  generated_sections:
+    start_marker: <!-- FOUNDATION_AUTO_START -->
+    end_marker: <!-- FOUNDATION_AUTO_END -->
+validation:
+  check_yaml_syntax: true
+  check_required_fields: true
+  check_file_paths: true
+  check_internal_links: true
+  check_duplicate_documents: true
+  check_naming_conventions: true
+  check_version_suffixes: true
+  check_missing_documents: true
+  check_empty_documents: true
+  check_unresolved_markers: true
+  check_conflicting_values: true
+  required_fields:
+  - project.name
+  - project.description_short
+  - project.status
+  - ownership.owner_name
+  - licenses.code.identifier
+  - github.repository_name
+  warning_only_fields:
+  - contacts.general_email
+  - contacts.security_email
+  - websites.documentation.url
+  - people.developer.name
+reports:
+  generation_report: generated/reports/RAPPORT_GENERATION.md
+  validation_report: generated/reports/RAPPORT_VALIDATION.md
+  missing_values_report: generated/reports/VALEURS_A_COMPLETER.md
+  conflicts_report: generated/reports/CONFLITS_DOCUMENTAIRES.md
+  changes_report: generated/reports/CHANGEMENTS_PROPOSES.md

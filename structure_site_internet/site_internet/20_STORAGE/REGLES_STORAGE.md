@@ -1,0 +1,13 @@
+# Structure — Stockage de fichiers
+
+## Organisation interne
+
+> À compléter pour ce projet.
+
+## Règles à respecter
+
+- aucun mot de passe réel ici
+- aucune clé API réelle ici
+- aucune donnée personnelle réelle ici
+- aucun vrai document confidentiel ici
+- ce dossier prépare une structure, il ne remplace pas une vraie mise en œuvre technique

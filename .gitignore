@@ -1,0 +1,140 @@
+# ==================================================
+# TEMPLATE PUBLIC — PROTECTION DES FUTURS CONTENUS
+# Le modèle complet est public.
+# Les vraies données d'usage ne le sont jamais.
+# Source : idée à retenir.zip / REGLE_GITHUB_TEMPLATE_GITIGNORE.md
+# ==================================================
+
+# Secrets / configuration réelle
+.env
+.env.*
+!.env.example
+!.env.exemple
+config.local.*
+secrets/
+secret/
+
+# Mots de passe / clés / identifiants
+password.txt
+motdepasse.txt
+secret.txt
+admin_password.txt
+cle_api.txt
+api_key.txt
+token.txt
+
+# Bases de données locales ou réelles
+*.sqlite
+*.sqlite3
+*.db
+*.mdb
+*.sql
+
+# Logs réels
+*.log
+debug.log
+error.log
+
+# Sauvegardes / exports réels
+backups/
+backup/
+exports/
+export/
+*.bak
+*.backup
+*.dump
+
+# Stockage réel / temporaire
+storage/private/
+storage/uploads/
+storage/temp/
+uploads/
+tmp/
+temp/
+var/
+
+# Fichiers privés
+private/
+prive/
+documents_prives/
+fichiers_prives/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Caches / dépendances
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+vendor/
+
+# IDE / éditeurs
+.vscode/
+.idea/
+
+# Archives générées
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Bouton local personnel (méthode Gesyra, voir idée à retenir.zip / METHODE_GESYRA_STRUCTURE_COMMUNE_PROJETS.md)
+lancer_claude.bat
+
+# ==================================================
+# FONDATION — RÈGLES À ACTIVER DANS UN PROJET RÉEL
+# ==================================================
+# Fondation publie volontairement une structure complète.
+# Les dossiers ci-dessous doivent rester visibles dans le modèle.
+#
+# Dans un projet réel dérivé de Fondation, supprimer le caractère #
+# devant les lignes nécessaires pour activer les exclusions Git.
+
+# structure_site_internet/site_internet/08_LOGS_ET_ERREURS/
+# structure_site_internet/base_de_donnees/05_LOGS_ERREURS/
+# structure_site_internet/site_internet/13_PRIVE_NON_PUBLIC/
+
+# logs/
+# log/
+# private/
+# prive/
+# secrets/
+# storage/private/
+# cache/
+# tmp/
+# *.log
+
+# Attention : ne pas ignorer automatiquement 12_SECURITE/ en entier.
+# Ce dossier peut contenir de la documentation, des modèles, des procédures
+# ou des checklists de sécurité. Il ne doit pas être traité comme un
+# dossier privé par défaut.
+
+# Si nécessaire, prévoir plutôt des règles précises pour les vrais secrets :
+
+# *.key
+# *.pem
+# *.cert
+# *.env
+# .env
+# secrets.*
+# credentials.*
+
+# Ces règles restent commentées dans Fondation : l'objectif du dépôt
+# Fondation lui-même est de publier un modèle complet, pas de masquer une
+# partie de sa propre structure. Voir aussi
+# structure_site_internet/MODELE_GITIGNORE_A_ADAPTER.md pour le détail par
+# projet dérivé.
+
+# ==================================================
+# FONDATION — GUIDE UTILISATEUR À IGNORER SI BESOIN
+# ==================================================
+# Le dossier guide_utilisateur/ est publié dans Fondation
+# pour aider au démarrage d'un nouveau projet.
+#
+# Dans votre propre projet, vous pouvez supprimer le #
+# ci-dessous si vous ne souhaitez pas versionner ce guide.
+
+# guide_utilisateur/
