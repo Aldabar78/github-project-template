@@ -81,14 +81,25 @@ AUTO_BEGIN_MARKER = "<!-- STRUCTURE_AUTO_DEBUT -->"
 AUTO_END_MARKER = "<!-- STRUCTURE_AUTO_FIN -->"
 
 GENERATED_BY_LINE = (
+    "> Généré par `update_structures_inventaires.py`."
+)
+
+LEGACY_GENERATED_BY_LINE = (
     "> Généré automatiquement par `update_structures_inventaires.py`."
 )
 
-USER_COMMENTS_BLOCK = (
-    "## Commentaires utilisateur\n\n"
+USER_COMMENTS_HEADING = "## Commentaires utilisateur"
+
+LEGACY_USER_COMMENTS_BLOCK = (
+    f"{USER_COMMENTS_HEADING}\n\n"
     "- \n"
     "- \n"
     "- \n\n"
+)
+
+USER_COMMENTS_BLOCK = (
+    f"{USER_COMMENTS_HEADING}\n\n"
+    "\n"
 )
 
 
@@ -840,8 +851,29 @@ class StructureManager:
 
         Tout le contenu manuel existant est conservé.
         """
+        if LEGACY_GENERATED_BY_LINE in before:
+            before = before.replace(
+                LEGACY_GENERATED_BY_LINE,
+                GENERATED_BY_LINE,
+                1,
+            )
+
+        if LEGACY_USER_COMMENTS_BLOCK in before:
+            before = before.replace(
+                LEGACY_USER_COMMENTS_BLOCK,
+                USER_COMMENTS_BLOCK,
+                1,
+            )
+
         if GENERATED_BY_LINE in before:
-            return before
+            if USER_COMMENTS_HEADING in before:
+                return before
+
+            return before.replace(
+                GENERATED_BY_LINE,
+                f"{GENERATED_BY_LINE}\n\n{USER_COMMENTS_BLOCK}",
+                1,
+            )
 
         prefix = (
             f"{GENERATED_BY_LINE}\n\n"
@@ -865,7 +897,11 @@ class StructureManager:
             )
         )
 
-        if GENERATED_BY_LINE not in before:
+        if (
+            GENERATED_BY_LINE not in before
+            or USER_COMMENTS_HEADING not in before
+            or LEGACY_USER_COMMENTS_BLOCK in before
+        ):
             return True
 
         if not old_auto:

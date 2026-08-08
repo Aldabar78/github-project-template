@@ -29,7 +29,7 @@ Le script ne supprime un fichier que si :
 ET
 
 - il contient le marqueur :
-  Généré par `structure_inventaire`.
+  Généré par `update_structures_inventaires.py`.
 
 Un fichier STRUCTURE_*.md sans ce marqueur n'est jamais supprimé.
 """
@@ -39,7 +39,7 @@ import sys
 from pathlib import Path
 
 
-MARKER = "Généré par `structure_inventaire`."
+MARKER = "Généré par `update_structures_inventaires.py`."
 
 STRUCTURE_GENERAL_NAME = "STRUCTURE_GENERALE.md"
 STRUCTURE_PREFIX = "STRUCTURE_"

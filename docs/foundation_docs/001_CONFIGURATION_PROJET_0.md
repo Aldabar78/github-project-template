@@ -1,7 +1,7 @@
 # CONFIGURATION_PROJET_0
 
 > **Statut** : modèle Fondation à adapter  
-> **Fichier associé** : `templates/foundation_project.yaml`  
+> **Fichier associé** : `foundation_project.yaml`  
 > **Principe** : une source structurée pour les informations répétitives du projet.
 
 ## Objectif
@@ -253,7 +253,7 @@ et ne doit pas modifier silencieusement le projet.
 Le modèle complet est fourni dans :
 
 ```text
-templates/foundation_project.yaml
+foundation_project.yaml
 ```
 
 Il est volontairement exhaustif. Un petit projet peut laisser de nombreux champs vides.

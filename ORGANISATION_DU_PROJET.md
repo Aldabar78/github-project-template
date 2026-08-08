@@ -151,6 +151,8 @@ Un projet dérivé peut donc :
 - supprimer certains dossiers inutiles ;
 - compléter progressivement la structure.
 
+Par défaut, conserver au maximum la structure initiale. Ne supprimer un dossier que si vous avez vérifié qu’il ne sert pas au projet.
+
 La règle importante est que le rôle de chaque dossier reste clair.
 
 ---
