@@ -45,6 +45,49 @@ Un projet plus complet pourra les utiliser progressivement.
 
 ## Utiliser Fondation pour démarrer un projet
 
+Pour un chemin encore plus direct, voir :
+
+[`QUICKSTART.md`](QUICKSTART.md)
+
+### Démarrage rapide
+
+1. Cloner le dépôt et ouvrir le bon dossier.
+   - `git clone https://github.com/Aldabar78/github-project-template.git`
+   - `cd github-project-template`
+2. Basculez sur la branche principale :
+   - `git switch principal`
+3. Choisir si vous utilisez Fondation comme :
+   - un dépôt de référence complet, ou
+   - une base de départ pour votre projet.
+4. Conserver au maximum la structure initiale et ne retirer que les dossiers qui ne sont clairement pas utiles.
+5. Compléter d’abord : `foundation_project.yaml`, `README.md`, `.gitignore`, `LICENSE` et la licence.
+6. Si la structure du dépôt change, régénérez les inventaires : `python update_structures_inventaires.py --apply`
+
+### Que garder dans un projet dérivé ?
+
+| Dossier | Rôle | Statut conseillé |
+|---|---|---|
+| `README.md`, `START_HERE.md`, `AGENTS.md`, `ORGANISATION_DU_PROJET.md`, `STRUCTURE_GENERALE.md` | Documents d’orientation | recommandé |
+| `foundation_project.yaml` | Configuration structurée du projet | recommandé |
+| `docs/` | Documentation officielle et légale | recommandé sauf si projet très minimal |
+| `docs/suivi_projet/` | Suivi humain du projet (idées, tâches, décisions, avancement) | recommandé si vous gardez le suivi dans le dépôt |
+| `M_poste_de_pilotage/` | Interface utilisateur ou tableau de bord du projet | optionnel selon besoin |
+| `guide_utilisateur/` | Guide d’adaptation du template | optionnel |
+| `M1_MODULE_PRINCIPAL/` à `M4_PLUGINS/`, `structure_site_internet/`, `tests/` | Espaces réservés au contenu projet | optionnel selon besoin |
+| `archives/`, `logs/`, `.github/` | Historique, traces, contribution | historique / à conserver seulement si utile |
+
+### Fichiers clés à connaître
+
+- `README.md` : présentation du dépôt et du modèle.
+- `START_HERE.md` : premier parcours conseillé.
+- `AGENTS.md` : règles d’usage pour les assistants IA.
+- `ORGANISATION_DU_PROJET.md` : organisation et rangement du dépôt.
+- `STRUCTURE_GENERALE.md` : inventaire automatique de l’arborescence.
+- `foundation_project.yaml` : configuration structurée du projet.
+- `.gitignore` : exclusions à adapter pour un projet réel.
+- `update_structures_inventaires.py` : script pour régénérer les inventaires de structure.
+- `guide_utilisateur/` : guide d’adaptation du template.
+
 Un guide pratique est disponible ici :
 
 [`guide_utilisateur/`](guide_utilisateur/)
@@ -76,5 +119,6 @@ Dans ce dépôt :
 
 ```text
 Fondation = le socle commun réutilisable pour organiser des projets.
-Gesyra    = la logique, la méthode, l’inspiration et l’héritage historique.
-Gesyni    = ancien nom historique, à ne pas utiliser comme nom actif.
+Gesyra    = nom et méthode historiques ayant inspiré Fondation.
+Gesyni    = ancien nom historique, à ne pas utiliser comme identité active.
+Seules les mentions historiques de Gesyra et Gesyni sont admises dans des documents d’héritage ou des archives.

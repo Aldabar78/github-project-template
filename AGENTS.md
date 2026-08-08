@@ -71,6 +71,8 @@ Fondation est un socle commun réutilisable destiné à servir de base à plusie
 
 **Gesyni** est un ancien nom historique et ne doit pas être réutilisé comme identité active.
 
+Les mentions `Gesyra` et `Gesyni` sont réservées aux documents historiques, aux archives et aux explications de l’héritage. Le nom actif du projet reste Fondation.
+
 OpenMemo et les autres prototypes ou anciens noms doivent également être considérés comme historiques lorsqu’ils apparaissent dans le dépôt.
 
 ---

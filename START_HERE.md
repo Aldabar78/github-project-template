@@ -26,18 +26,27 @@ La décision finale reste humaine.
 
 Pour découvrir et utiliser Fondation :
 
-1. Lire `README.md`
-2. Lire `START_HERE.md` (ce fichier)
-3. Lire `docs/livre_blanc/LIVRE_BLANC_FONDATION.md`
-4. Pour un parcours détaillé pas à pas, lire `guide_utilisateur/README.md`
-5. Choisir ou confirmer la licence du projet utilisateur
+1. Cloner ce dépôt et ouvrir le dossier local.
+   - `git clone https://github.com/Aldabar78/github-project-template.git`
+   - `cd github-project-template`
+2. Basculez sur la branche principale :
+   - `git switch principal`
+3. Lire `README.md`
+4. Lire `START_HERE.md` (ce fichier)
+5. Lire `QUICKSTART.md` pour un chemin direct vers la mise en route
+6. Lire `docs/livre_blanc/LIVRE_BLANC_FONDATION.md`
+7. Pour un parcours détaillé pas à pas, lire `guide_utilisateur/README.md`
+8. Comprendre que :
+   - `docs/suivi_projet/` sert au suivi humain du projet,
+   - `M_poste_de_pilotage/` sert à l’interface ou au tableau de bord.
+9. Choisir ou confirmer la licence du projet utilisateur
    (voir `docs/foundation_docs/GUIDE_LICENCES.md`)
-6. Compléter les champs `À compléter`
-7. Adapter les documents légaux de `docs/LEGAL_ET_CONFORMITE/`
-8. Vérifier `.gitignore`
-9. Supprimer ou ignorer les dossiers inutiles au projet réel
-10. Vérifier que la structure documentaire correspond bien au projet
-11. Régénérer les fichiers `STRUCTURE_*.md` lorsque la structure ou le contenu inventorié du projet a changé
+10. Compléter les champs `À compléter`
+11. Adapter les documents légaux de `docs/LEGAL_ET_CONFORMITE/`
+12. Vérifier `.gitignore`
+13. Conserver au maximum la structure initiale et retirer uniquement les dossiers qui ne servent pas au projet réel
+14. Vérifier que la structure documentaire correspond bien au projet
+15. Régénérer les fichiers `STRUCTURE_*.md` lorsque la structure ou le contenu inventorié du projet a changé
 
 Les fichiers `STRUCTURE_*.md` réunissent désormais la représentation de la structure et l’inventaire lisible correspondant.
 

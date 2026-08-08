@@ -4,23 +4,23 @@ schema:
   language: fr
   last_updated: '2026-08-07'
 project:
-  name: ''
-  display_name: ''
-  short_name: ''
-  slug: ''
-  description_short: ''
-  description_long: ''
-  tagline: ''
-  project_type: ''
-  category: ''
-  domain: ''
+  name: 'Fondation'
+  display_name: 'Fondation'
+  short_name: 'Fondation'
+  slug: 'fondation'
+  description_short: 'Socle commun réutilisable pour structurer un projet documentaire et méthodologique.'
+  description_long: 'Fondation est un dépôt modèle qui fournit une structure de dossiers, des documents de gouvernance et des repères méthodologiques pour démarrer un projet propre, lisible et transmissible.'
+  tagline: 'Template méthodologique de projet'
+  project_type: 'template'
+  category: 'documentation'
+  domain: 'project-management'
   version: 0.1.0
-  status: ''
-  maturity: ''
+  status: draft
+  maturity: initial
   visibility: public
-  created_date: ''
+  created_date: '2026-08-09'
   public_launch_date: ''
-  last_release_date: ''
+  last_release_date: '2026-08-09'
   language_primary: fr
   languages:
   - fr
@@ -92,26 +92,26 @@ governance:
     adr_directory: docs/decisions
     decision_register: docs/DECISIONS_0.md
 github:
-  username: ''
+  username: 'Aldabar78'
   organization: ''
-  repository_name: ''
-  repository_full_name: ''
-  repository_url: ''
-  clone_https_url: ''
-  clone_ssh_url: ''
-  issues_url: ''
+  repository_name: 'github-project-template'
+  repository_full_name: 'Aldabar78/github-project-template'
+  repository_url: 'https://github.com/Aldabar78/github-project-template'
+  clone_https_url: 'https://github.com/Aldabar78/github-project-template.git'
+  clone_ssh_url: 'git@github.com:Aldabar78/github-project-template.git'
+  issues_url: 'https://github.com/Aldabar78/github-project-template/issues'
   discussions_url: ''
   projects_url: ''
   wiki_url: ''
   releases_url: ''
   visibility: public
-  default_branch: main
+  default_branch: principal
   issues_enabled: true
   discussions_enabled: false
   wiki_enabled: false
   projects_enabled: false
   protected_branches:
-  - main
+  - principal
 websites:
   main:
     name: Site officiel
