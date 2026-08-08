@@ -1,4 +1,18 @@
 #!/usr/bin/env python3
+#
+# POUR LANCER CE PROGRAMME SOUS WINDOWS :
+# 1. Ouvrir dans l’Explorateur le répertoire du projet à analyser.
+# 2. Cliquer dans la barre d’adresse (ou faire Ctrl+L).
+# 3. Taper : cmd
+# 4. Appuyer sur Entrée.
+# 5. Dans la fenêtre noire qui s’ouvre, taper :
+#
+#       python update_structures_inventaires.py --apply
+#
+# Pour vérifier les changements sans modifier les fichiers :
+#
+#       python update_structures_inventaires.py --preview
+#
 """
 Script de mise à jour automatique des structures du projet.
 
@@ -65,6 +79,17 @@ STRUCTURE_SUFFIX = ".md"
 
 AUTO_BEGIN_MARKER = "<!-- STRUCTURE_AUTO_DEBUT -->"
 AUTO_END_MARKER = "<!-- STRUCTURE_AUTO_FIN -->"
+
+GENERATED_BY_LINE = (
+    "> Généré automatiquement par `update_structures_inventaires.py`."
+)
+
+USER_COMMENTS_BLOCK = (
+    "## Commentaires utilisateur\n\n"
+    "- \n"
+    "- \n"
+    "- \n\n"
+)
 
 
 class StructureManager:
@@ -410,7 +435,12 @@ class StructureManager:
                 f"`{dirpath.name}/`."
             )
 
-        return f"{title}\n\n{intro}\n\n"
+        return (
+            f"{GENERATED_BY_LINE}\n\n"
+            f"{title}\n\n"
+            f"{intro}\n\n"
+            f"{USER_COMMENTS_BLOCK}"
+        )
 
     # ==============================================================
     # ARBORESCENCE
@@ -800,17 +830,43 @@ class StructureManager:
     # MISE À JOUR
     # ==============================================================
 
+    def ensure_generated_header(
+        self,
+        before: str,
+    ) -> str:
+        """
+        Ajoute la signature et une zone de commentaires aux anciennes
+        structures qui ne les possèdent pas encore.
+
+        Tout le contenu manuel existant est conservé.
+        """
+        if GENERATED_BY_LINE in before:
+            return before
+
+        prefix = (
+            f"{GENERATED_BY_LINE}\n\n"
+            f"{USER_COMMENTS_BLOCK}"
+        )
+
+        if before and not before.startswith("\n"):
+            return prefix + before
+
+        return prefix + before.lstrip("\n")
+
     def needs_update(
         self,
         filepath: Path,
         dirpath: Path,
     ) -> bool:
 
-        _, old_auto, _ = (
+        before, old_auto, _ = (
             self.extract_manual_content(
                 filepath
             )
         )
+
+        if GENERATED_BY_LINE not in before:
+            return True
 
         if not old_auto:
             return True
@@ -844,6 +900,8 @@ class StructureManager:
                 for error in self.errors
             ):
                 return
+
+            before = self.ensure_generated_header(before)
 
         else:
 
